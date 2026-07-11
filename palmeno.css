@@ -1,0 +1,100 @@
+/* Arte Palmeño — decorative patterns & layout helpers */
+
+.palmeno-divider {
+  width: 100%;
+  line-height: 0;
+  border-block: var(--outline);
+  background: var(--yellow);
+}
+
+.palmeno-divider svg {
+  width: 100%;
+  height: 72px;
+  display: block;
+}
+
+.palmeno-scene {
+  width: 100%;
+  display: block;
+}
+
+.palmeno-scene--hero {
+  min-height: 220px;
+}
+
+.palmeno-scene--sm {
+  max-width: 140px;
+}
+
+.palmeno-frame {
+  position: relative;
+}
+
+.palmeno-frame__corner {
+  position: absolute;
+  width: 56px;
+  height: 56px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.palmeno-frame__corner--tl { top: -8px; left: -8px; }
+.palmeno-frame__corner--br { bottom: -8px; right: -8px; }
+
+.palmeno-motifs {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.palmeno-motif {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+}
+
+.palmeno-motif svg {
+  width: 100%;
+  height: 100%;
+}
+
+.hero__deco--sun svg {
+  filter: drop-shadow(3px 3px 0 rgba(61, 46, 31, 0.2));
+}
+
+.story__visual .palmeno-frame {
+  padding: 12px;
+  background: var(--yellow);
+  border: var(--outline);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.story__visual .card--frame {
+  border: none;
+  box-shadow: none;
+  border-radius: calc(var(--radius-lg) - 8px);
+}
+
+.features__hero-card .palmeno-scene {
+  max-width: 200px;
+  margin: 0 auto 0.5rem;
+}
+
+.cta__deco svg {
+  width: 90px;
+  height: auto;
+}
+
+.footer__palmeno {
+  padding: 1rem 0 0;
+  opacity: 0.9;
+}
+
+.footer__palmeno svg {
+  width: 100%;
+  height: 56px;
+  display: block;
+}

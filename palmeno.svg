@@ -1,0 +1,17 @@
+<!-- Arte Palmeño  símbolos reutilizables (referencia) -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <defs>
+    <!-- Sol clásico: círculo rojo + rayos cuadrados amarillos -->
+    <symbol id="palmeno-sol" viewBox="0 0 64 64">
+      <rect x="28" y="2" width="8" height="10" fill="#F2E30F" stroke="#3D2E1F" stroke-width="2"/>
+      <rect x="28" y="52" width="8" height="10" fill="#F2E30F" stroke="#3D2E1F" stroke-width="2"/>
+      <rect x="2" y="28" width="10" height="8" fill="#F2E30F" stroke="#3D2E1F" stroke-width="2"/>
+      <rect x="52" y="28" width="10" height="8" fill="#F2E30F" stroke="#3D2E1F" stroke-width="2"/>
+      <rect x="10" y="10" width="8" height="8" fill="#F2E30F" stroke="#3D2E1F" stroke-width="2" transform="rotate(-45 14 14)"/>
+      <rect x="46" y="10" width="8" height="8" fill="#F2E30F" stroke="#3D2E1F" stroke-width="2" transform="rotate(45 50 14)"/>
+      <rect x="10" y="46" width="8" height="8" fill="#F2E30F" stroke="#3D2E1F" stroke-width="2" transform="rotate(45 14 50)"/>
+      <rect x="46" y="46" width="8" height="8" fill="#F2E30F" stroke="#3D2E1F" stroke-width="2" transform="rotate(-45 50 50)"/>
+      <circle cx="32" cy="32" r="14" fill="#D92534" stroke="#3D2E1F" stroke-width="2.5"/>
+    </symbol>
+  </defs>
+</svg>
